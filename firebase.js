@@ -4,7 +4,7 @@ import { getDatabase } from "firebase/database";
 import { getAuth, signInAnonymously } from "firebase/auth";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCMHH2x_37_lbt6DGyf7eF7MwvS-zEcAjk",
+  apiKey: "*****************************************",
   authDomain: "esp32-ba834.firebaseapp.com",
   databaseURL: "https://esp32-ba834-default-rtdb.asia-southeast1.firebasedatabase.app",
   projectId: "esp32-ba834",
